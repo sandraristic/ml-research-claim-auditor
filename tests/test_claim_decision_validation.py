@@ -1,12 +1,3 @@
-"""Controlled, synthetic decision-level validation for Generic Claim Auditor.
-
-Run from repository root:
-    .venv/bin/python -m unittest discover -s . -p 'test_claim_decision_validation.py' -v
-
-This tests rule implementation, NOT independent scientific validity.
-No real datasets or production credentials are needed.
-"""
-
 import json
 import tempfile
 import unittest

@@ -1,0 +1,13 @@
+case_id,source_title,source_url,source_version,dataset_id,protocol_id,target_class,baseline_method,challenger_method,fpr_limit,split_ids,metrics_evidence_ref,test_population_evidence,preprocessing_evidence,label_definition_evidence,annotation_1,annotation_2,adjudicated_reference_label,reference_rationale,baseline_metric_output,baseline_metadata_output,auditor_output,held_out,notes
+CASE-001,,,,,,,,,,,,,,,,,,,,,,,
+CASE-002,,,,,,,,,,,,,,,,,,,,,,,
+CASE-003,,,,,,,,,,,,,,,,,,,,,,,
+CASE-004,,,,,,,,,,,,,,,,,,,,,,,
+CASE-005,,,,,,,,,,,,,,,,,,,,,,,
+CASE-006,,,,,,,,,,,,,,,,,,,,,,,
+CASE-007,,,,,,,,,,,,,,,,,,,,,,,
+CASE-008,,,,,,,,,,,,,,,,,,,,,,,
+CASE-009,,,,,,,,,,,,,,,,,,,,,,,
+CASE-010,,,,,,,,,,,,,,,,,,,,,,,
+CASE-011,,,,,,,,,,,,,,,,,,,,,,,
+CASE-012,,,,,,,,,,,,,,,,,,,,,,,

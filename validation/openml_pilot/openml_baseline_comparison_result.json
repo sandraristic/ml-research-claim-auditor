@@ -1,0 +1,136 @@
+{
+  "analysis_type": "EXPLORATORY_RULE_COMPARISON_NOT_INDEPENDENT_GROUND_TRUTH_VALIDATION",
+  "source": "/mnt/data/paired_metrics.csv",
+  "fpr_limit": 0.01,
+  "n_splits": 10,
+  "counts": {
+    "naive_recall_positive": 2,
+    "fpr_aware_conditional_positive": 0,
+    "auditor_descriptive_conditional_positive": 0,
+    "auditor_scientific_support_verified": 0,
+    "naive_positive_without_joint_fpr_feasibility": 2,
+    "FPR_INFEASIBLE": 8,
+    "WIN": 0,
+    "LOSS": 1,
+    "TIE": 1
+  },
+  "limitations": [
+    "Decisions of all three approaches are reconstructed from the same exported metrics; this script does not invoke the running Auditor API.",
+    "Scientific-support verification is explicitly false because independent comparability evidence was not supplied.",
+    "No independent truth labels exist here; unsafe-support/error rates, statistical significance, and scientific novelty cannot be estimated.",
+    "These are ten folds from one task, not ten independent studies.",
+    "FPR-aware and Auditor descriptive decisions use the same numeric rule; no incremental numeric gain is established."
+  ],
+  "per_split": [
+    {
+      "split_id": "repeat-0.0-fold-0.0",
+      "naive_higher_recall": false,
+      "fpr_aware_conditional_win": false,
+      "auditor_descriptive_conditional_win": false,
+      "auditor_scientific_support_verified": false,
+      "independent_comparability_verified": false,
+      "both_fpr_feasible": false,
+      "descriptive_outcome": "FPR_INFEASIBLE",
+      "naive_positive_without_joint_fpr_feasibility": false
+    },
+    {
+      "split_id": "repeat-0.0-fold-1.0",
+      "naive_higher_recall": true,
+      "fpr_aware_conditional_win": false,
+      "auditor_descriptive_conditional_win": false,
+      "auditor_scientific_support_verified": false,
+      "independent_comparability_verified": false,
+      "both_fpr_feasible": false,
+      "descriptive_outcome": "FPR_INFEASIBLE",
+      "naive_positive_without_joint_fpr_feasibility": true
+    },
+    {
+      "split_id": "repeat-0.0-fold-2.0",
+      "naive_higher_recall": false,
+      "fpr_aware_conditional_win": false,
+      "auditor_descriptive_conditional_win": false,
+      "auditor_scientific_support_verified": false,
+      "independent_comparability_verified": false,
+      "both_fpr_feasible": false,
+      "descriptive_outcome": "FPR_INFEASIBLE",
+      "naive_positive_without_joint_fpr_feasibility": false
+    },
+    {
+      "split_id": "repeat-0.0-fold-3.0",
+      "naive_higher_recall": false,
+      "fpr_aware_conditional_win": false,
+      "auditor_descriptive_conditional_win": false,
+      "auditor_scientific_support_verified": false,
+      "independent_comparability_verified": false,
+      "both_fpr_feasible": false,
+      "descriptive_outcome": "FPR_INFEASIBLE",
+      "naive_positive_without_joint_fpr_feasibility": false
+    },
+    {
+      "split_id": "repeat-0.0-fold-4.0",
+      "naive_higher_recall": false,
+      "fpr_aware_conditional_win": false,
+      "auditor_descriptive_conditional_win": false,
+      "auditor_scientific_support_verified": false,
+      "independent_comparability_verified": false,
+      "both_fpr_feasible": true,
+      "descriptive_outcome": "LOSS",
+      "naive_positive_without_joint_fpr_feasibility": false
+    },
+    {
+      "split_id": "repeat-0.0-fold-5.0",
+      "naive_higher_recall": false,
+      "fpr_aware_conditional_win": false,
+      "auditor_descriptive_conditional_win": false,
+      "auditor_scientific_support_verified": false,
+      "independent_comparability_verified": false,
+      "both_fpr_feasible": false,
+      "descriptive_outcome": "FPR_INFEASIBLE",
+      "naive_positive_without_joint_fpr_feasibility": false
+    },
+    {
+      "split_id": "repeat-0.0-fold-6.0",
+      "naive_higher_recall": false,
+      "fpr_aware_conditional_win": false,
+      "auditor_descriptive_conditional_win": false,
+      "auditor_scientific_support_verified": false,
+      "independent_comparability_verified": false,
+      "both_fpr_feasible": true,
+      "descriptive_outcome": "TIE",
+      "naive_positive_without_joint_fpr_feasibility": false
+    },
+    {
+      "split_id": "repeat-0.0-fold-7.0",
+      "naive_higher_recall": false,
+      "fpr_aware_conditional_win": false,
+      "auditor_descriptive_conditional_win": false,
+      "auditor_scientific_support_verified": false,
+      "independent_comparability_verified": false,
+      "both_fpr_feasible": false,
+      "descriptive_outcome": "FPR_INFEASIBLE",
+      "naive_positive_without_joint_fpr_feasibility": false
+    },
+    {
+      "split_id": "repeat-0.0-fold-8.0",
+      "naive_higher_recall": true,
+      "fpr_aware_conditional_win": false,
+      "auditor_descriptive_conditional_win": false,
+      "auditor_scientific_support_verified": false,
+      "independent_comparability_verified": false,
+      "both_fpr_feasible": false,
+      "descriptive_outcome": "FPR_INFEASIBLE",
+      "naive_positive_without_joint_fpr_feasibility": true
+    },
+    {
+      "split_id": "repeat-0.0-fold-9.0",
+      "naive_higher_recall": false,
+      "fpr_aware_conditional_win": false,
+      "auditor_descriptive_conditional_win": false,
+      "auditor_scientific_support_verified": false,
+      "independent_comparability_verified": false,
+      "both_fpr_feasible": false,
+      "descriptive_outcome": "FPR_INFEASIBLE",
+      "naive_positive_without_joint_fpr_feasibility": false
+    }
+  ]
+}

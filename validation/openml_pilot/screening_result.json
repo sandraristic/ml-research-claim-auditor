@@ -1,0 +1,23 @@
+{
+  "status": "METRIC_RECALCULATION_COMPLETED_NOT_SCIENTIFICALLY_VERIFIED",
+  "task_id": 3913,
+  "run_ids": [
+    10249991,
+    10249868
+  ],
+  "positive_class": "yes",
+  "fpr_limit": 0.01,
+  "matched_splits": 10,
+  "n_paired_samples": 522,
+  "outcome_counts": {
+    "WIN": 0,
+    "LOSS": 1,
+    "TIE": 1,
+    "FPR_INFEASIBLE": 8
+  },
+  "limitations": [
+    "Matching task/row IDs and labels does not independently verify preprocessing, leakage, or execution configuration.",
+    "Neither a statistical superiority claim nor research novelty follows from these results.",
+    "This is a source-screening and independent metric-recalculation pilot, not an Auditor-vs-baseline evaluation."
+  ]
+}

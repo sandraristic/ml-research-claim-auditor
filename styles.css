@@ -1059,7 +1059,7 @@ main>.panel .content>form button {
         margin: 0 0 15px;
     }
     .sidebar-nav {
-        flex-direction: row;
+        /*flex-direction: row;*/
         gap: 7px;
         overflow-x: auto;
     }
