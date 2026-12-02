@@ -111,6 +111,35 @@ export default function RegressionPanel() {
 
       <div className="content">
         <form onSubmit={run} style={formStyle}>
+          <div className="upload-guide">
+            <strong>Required input files</strong>
+
+            <p>
+              Upload both MITM validation archives to verify that
+              the original auditor and Generic Import produce
+              consistent results using the same experimental evidence.
+            </p>
+
+            <small>Both archives are required.</small>
+
+            <a
+              className="sample-download"
+              href={`${import.meta.env.BASE_URL}samples/mitm_corrected_validation.zip`}
+              download
+            >
+              <Download size={14} />
+              Download Corrected archive
+            </a>
+
+            <a
+              className="sample-download"
+              href={`${import.meta.env.BASE_URL}samples/mitm_stability_package.zip`}
+              download
+            >
+              <Download size={14} />
+              Download Stability archive
+            </a>
+          </div>
           <label className="field-label">
             Corrected MITM archive
             <input
@@ -163,6 +192,7 @@ export default function RegressionPanel() {
               : 'Run regression tests'}
           </button>
         </form>
+
 
         {error && (
           <div

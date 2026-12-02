@@ -24,7 +24,14 @@ function App() {
 
   const [importMode, setImportMode] = useState('generic');
   const pageTitles = { generic: 'Generic data import', mitm: 'MITM archive analysis', regression: 'Regression verification' };
-  const pageDescriptions = { generic: 'Import structured ML experiment results, evaluate conditional claims, and inspect scientific limitations.', mitm: 'Validate original MITM experiment archives and audit split-level evidence.', regression: 'Verify implementation consistency between the existing and generic import pipelines.' };
+  const pageDescriptions = {
+    generic:
+      'Import machine learning classification results from CSV or ZIP files and evaluate research claims across datasets and experimental protocols.',
+    mitm:
+      'Import supported Corrected or Stability MITM experiment archives to validate evidence and evaluate research claims.',
+    regression:
+      'Upload both Corrected and Stability MITM archives to verify consistency between the original and generic analysis modules.',
+  };
 
   const [health, setHealth] = useState('checking'), [protocol, setProtocol] = useState('corrected'), [file, setFile] = useState(null), [imp, setImp] = useState(null), [manifest, setManifest] = useState(null), [loading, setLoading] = useState(''), [error, setError] = useState(''), [audit, setAudit] = useState(null);
 
@@ -179,7 +186,11 @@ function App() {
             <span className="num">01</span>
             <div>
               <h2>Import experiment results</h2>
-              <p>Load a supported MITM experiment archive.</p>
+              <p>
+                Import experimental results from Man-in-the-Middle (MITM)
+                attack detection studies to validate evidence integrity
+                and evaluate research claims under defined FPR constraints.
+              </p>
             </div>
           </div>
           <form onSubmit={upload} className="content">
@@ -188,6 +199,38 @@ function App() {
               <option value="corrected">Corrected validation</option>
               <option value="stability">Stability validation</option>
             </select>
+
+            <div className="upload-guide">
+              <strong>Supported input files</strong>
+
+              <p>
+                Upload a ZIP archive containing MITM detection experiment
+                results corresponding to the selected validation protocol.
+              </p>
+
+              <small>
+                Example:{' '}
+                <code>
+                  {protocol === 'corrected'
+                    ? 'mitm_corrected_validation.zip'
+                    : 'mitm_stability_package.zip'}
+                </code>
+              </small>
+
+              <a
+                className="sample-download"
+                href={`${import.meta.env.BASE_URL}samples/${
+                  protocol === 'corrected'
+                    ? 'mitm_corrected_validation.zip'
+                    : 'mitm_stability_package.zip'
+                }`}
+                download
+              >
+                <Download size={14} />
+                Download sample ZIP
+              </a>
+            </div>
+
             <label className="dropzone">
               <FileArchive size={26} />
               <strong>

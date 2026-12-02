@@ -190,6 +190,34 @@ export default function GenericImportPanel() {
       <div className="content">
         {error && <div role="alert" className="error"><strong>Request failed:</strong> <pre>{error}</pre></div>}
         <form onSubmit={previewFile} className="generic-form generic-upload-form">
+          <div className="upload-guide">
+            <strong>Supported input files</strong>
+
+            <p>
+              Upload a CSV file or a ZIP archive containing a single CSV
+              with machine learning classification results.
+            </p>
+
+            <p>
+              Required fields: dataset, protocol, target class,
+              split, method, recall and FPR.
+              Column names can be mapped during import.
+            </p>
+
+            <small>
+              Example: <code>wine_external_validation.csv</code>
+            </small>
+
+            <a
+              className="sample-download"
+              href={`${import.meta.env.BASE_URL}samples/wine_external_validation.csv`}
+              download
+            >
+              <Download size={14} />
+              Download sample CSV
+            </a>
+          </div>
+
           <label htmlFor="generic-file">Experimental CSV or ZIP (max 8 MiB)</label>
           <input id="generic-file" type="file" accept=".csv,.zip" onChange={e => setFile(e.target.files?.[0] ?? null)} />
           <button type="submit" className="primary" disabled={!file || busy}>Preview columns</button>
